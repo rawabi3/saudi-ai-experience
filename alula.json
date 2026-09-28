@@ -1,0 +1,8 @@
+[
+  { "name": "Hegra", "category": "History & Heritage", "image": "images/hegra.jpg", "description": "Saudi Arabia's first UNESCO World Heritage Site, with monumental Nabataean tombs carved into sandstone." },
+  { "name": "Maraya", "category": "Arts & Culture", "image": "images/maraya.jpg", "description": "The world's largest mirrored building, hosting concerts, exhibitions and events." },
+  { "name": "Elephant Rock", "category": "Nature", "image": "images/elephantrock.jpg", "description": "A massive natural rock formation shaped like an elephant, best seen at sunset." },
+  { "name": "AlUla Old Town", "category": "History & Heritage", "image": "images/alulaoldtown.jpg", "description": "A restored mudbrick old town with narrow alleys, shops and cafes." },
+  { "name": "AlUla Oasis", "category": "Nature", "image": "images/alulaoasis.jpg", "description": "A lush green oasis of date palms stretching for kilometers through the desert." },
+  { "name": "Sharaan Nature Reserve", "category": "Adventure", "image": "images/sharaan.jpg", "description": "A protected reserve for hiking, wildlife and dramatic desert landscapes." }
+]

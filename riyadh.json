@@ -1,0 +1,6 @@
+[
+  { "name": "Kingdom Centre", "category": "City & Views", "image": "images/kingdomtower.jpg", "description": "An iconic tower with a sky bridge offering panoramic views of Riyadh." },
+  { "name": "Boulevard Riyadh City", "category": "Entertainment", "image": "images/boulevard.jpg", "description": "A lively entertainment district with dining, events and nightlife." },
+  { "name": "Diriyah", "category": "History & Heritage", "image": "images/diriyah.jpg", "description": "The birthplace of the first Saudi state, with restored mudbrick architecture." },
+  { "name": "Edge of the World", "category": "Adventure", "image": "images/edgeofworld.jpg", "description": "A dramatic desert cliff just outside the city, popular for hiking and sunsets." }
+]

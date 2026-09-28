@@ -1,0 +1,8 @@
+[
+  { "name": "AlUla Wonders Season", "location": "AlUla", "date": "Oct - Mar", "category": "Culture" },
+  { "name": "Red Sea International Film Festival", "location": "Jeddah", "date": "December", "category": "Arts" },
+  { "name": "Riyadh Season", "location": "Riyadh", "date": "Oct - Mar", "category": "Entertainment" },
+  { "name": "Jeddah Season", "location": "Jeddah", "date": "Summer", "category": "Entertainment" },
+  { "name": "Soudah Season", "location": "Aseer", "date": "Jul - Sep", "category": "Nature" },
+  { "name": "Diriyah E-Prix", "location": "Riyadh", "date": "February", "category": "Sports" }
+]

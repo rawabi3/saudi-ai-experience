@@ -1,0 +1,56 @@
+[
+  {
+    "id": "alula",
+    "name": "AlUla",
+    "region": "Madinah Region",
+    "type": "Heritage & Culture",
+    "categories": ["Culture", "Nature", "Adventure"],
+    "image": "images/alula.jpg",
+    "description": "Ancient tombs, sandstone canyons and a living oasis in the northwest desert."
+  },
+  {
+    "id": "redsea",
+    "name": "The Red Sea",
+    "region": "Tabuk Region",
+    "type": "Luxury & Marine",
+    "categories": ["Beach", "Luxury", "Wellness"],
+    "image": "images/redsea.jpg",
+    "description": "Untouched islands, coral reefs and luxury resorts where nature comes first."
+  },
+  {
+    "id": "amaala",
+    "name": "AMAALA",
+    "region": "Tabuk Region",
+    "type": "Wellness & Luxury",
+    "categories": ["Luxury", "Wellness", "Art"],
+    "image": "images/amaala.jpg",
+    "description": "A calm coastal destination focused on wellness, art and marine experiences."
+  },
+  {
+    "id": "riyadh",
+    "name": "Riyadh",
+    "region": "Riyadh Region",
+    "type": "City & Entertainment",
+    "categories": ["Culture", "Food", "Entertainment"],
+    "image": "images/riyadh.jpg",
+    "description": "The capital, where modern towers meet historic districts, dining and events."
+  },
+  {
+    "id": "jeddah",
+    "name": "Jeddah",
+    "region": "Makkah Region",
+    "type": "Sea & Heritage",
+    "categories": ["Beach", "Culture", "Food"],
+    "image": "images/jeddah.jpg",
+    "description": "A Red Sea port city known for Al-Balad, its corniche and its food scene."
+  },
+  {
+    "id": "aseer",
+    "name": "Aseer",
+    "region": "Aseer Region",
+    "type": "Mountains & Nature",
+    "categories": ["Nature", "Adventure", "Photography"],
+    "image": "images/aseer.jpg",
+    "description": "Green mountains, cool weather and villages set among the clouds."
+  }
+]
